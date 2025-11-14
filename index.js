@@ -1,7 +1,7 @@
 function primeNumber(num){
     if (num <= 1){
         return false;
-        
+
     }
     for ( let i = 2; i <= num; i++){
         if ( num % i == 0){
@@ -10,4 +10,12 @@ function primeNumber(num){
         
     }
     return true;
+}
+
+function evenOdd(num){
+    if ( num % 2 == 0){
+        return true;
+    }
+    return false;
+    
 }
